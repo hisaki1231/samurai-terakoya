@@ -1,0 +1,53 @@
+ Documents % mkdir git_challenge
+ Documents % cd git_challenge
+ git_challenge % touch hello_world.txt
+ git_challenge % ls
+hello_world.txt
+ git_challenge % git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/ami/Documents/git_challenge/.git/
+ git_challenge % git add hello_world.txt
+ git_challenge % git commit -m "メッセージ"
+[master 7b52e3f] メッセージ
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ git_challenge % git add hello_world.txt
+ git_challenge % git commit -m "メッセージ"
+[master c66ec4f] メッセージ
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+git_challenge % git log
+commit c66ec4f57d06c8eee4867ea379a52d51e81e6e46 (HEAD -> master)
+Author: hisaki1231 <email>
+Date:   Fri Dec 4 12:55:00 2026 +0900
+
+    メッセージ
+
+commit 7b52e3f3716885a60e2bfc12ef9ebe1d6ca26fe0
+Author: hisaki1231 <email>
+Date:   Fri Dec 4 12:51:09 2026 +0900
+
+    メッセージ
+
+commit 9ce5ea56c58b41ff1cd80636f6c90c260699f191
+Author: hisaki1231 <email>
+Date:   Fri Dec 4 12:03:29 2026 +0900
+
+    メッセージ
+
+commit 8214f461bcc6bcd94af3eaccece3387071982a85
+Author: hisaki1231 <amikabocha.1212@gmail.com>
+Date:   Fri Dec 4 12:01:57 2026 +0900
+
+    メッセージ
+ git_challenge % 
