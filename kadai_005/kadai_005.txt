@@ -1,0 +1,25 @@
+ Documents % mkdir git_challenge 
+ Documents % cd git_challenge 
+ git_challenge % touch hello_world.txt
+ git_challenge % ls
+hello_world.txt
+ git_challenge % git branch
+* main
+ git_challenge % git branch -M main
+ git_challenge %
+echo "Hello World" > hello_world.txt
+ git_challenge % git add hello_world.txt
+ git_challenge % git commit -m "hello_world.txtを追加"
+[main 876b335] hello_world.txtを追加
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+ git_challenge % echo "こんにちは世界" >> hello_world.txt
+ git_challenge % git add hello_world.txt
+ git_challenge % git commit -m "日本語訳を追記"
+[main e66ec32] 日本語訳を追記
+ 1 file changed, 1 insertion(+)
+ git_challenge % git log --oneline
+e66ec32 (HEAD -> main) 日本語訳を追記
+876b335 hello_world.txtを追加
+3f17100 メッセージ
+634eb73 メッセージ
+ git_challenge % 
