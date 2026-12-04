@@ -1,0 +1,31 @@
+Documents % mkdir git_challenge
+Documents % cd git_challenge
+git_challenge % git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/name/Documents/git_challenge/.git/
+git_challenge % echo "Hello World" > hello_world.txt 
+git_challenge % git add hello_world.txt
+git_challenge % git commit -m "Add 'Hello, world!' to hello_world.txt" 
+[master (root-commit) 1ca2c09] Add 'Hello, world!' to hello_world.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+git_challenge % echo "こんにちは、世界！" >> hello_world.txt
+git_challenge % git add hello_world.txt
+git_challenge % git commit -m "Add 'こんにちは、世界！' to hello_world.txt"
+[master a88fb0e] Add 'こんにちは、世界！' to hello_world.txt
+ 1 file changed, 1 insertion(+)
+git_challenge % git log --oneline
+a88fb0e (HEAD -> master) Add 'こんにちは、世界！' to hello_world.txt
+1ca2c09 Add 'Hello, world!' to hello_world.txt
