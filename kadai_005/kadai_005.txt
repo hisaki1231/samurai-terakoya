@@ -29,3 +29,5 @@ git_challenge % git commit -m "Add 'こんにちは、世界！' to hello_world.
 git_challenge % git log --oneline
 a88fb0e (HEAD -> master) Add 'こんにちは、世界！' to hello_world.txt
 1ca2c09 Add 'Hello, world!' to hello_world.txt
+
+プルリクエスト確認用
